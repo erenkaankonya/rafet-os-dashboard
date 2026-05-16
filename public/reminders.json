@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Sosyal",
+    "completed": false,
+    "dueDate": "",
+    "notes": "",
+    "priority": 0,
+    "list": "Anımsatıcılar"
+  },
+  {
+    "title": "Yeni Anımsatıcı",
+    "completed": false,
+    "dueDate": "2026-05-15T21:45:00.000Z",
+    "notes": "",
+    "priority": 0,
+    "list": "Anımsatıcılar"
+  },
+  {
+    "title": "Yeni Anımsatıcı",
+    "completed": false,
+    "dueDate": "2024-05-07T06:00:00.000Z",
+    "notes": "",
+    "priority": 0,
+    "list": "Anımsatıcılar"
+  }
+]
